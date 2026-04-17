@@ -1,10 +1,117 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-br">
 <head>
-  <title>Meu Novo Projeto</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Flávio Medeiros</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <h1>Meu Novo Projeto</h1>
-  <p>Projeto criado no Antigravity</p>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Flávio Medeiros</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Olá, eu sou Flávio Medeiros</h2>
+            <p>Desenvolvedor Full Stack apaixonado por criar soluções inovadoras e experiências digitais incríveis.</p>
+            <a href="#projects" class="btn">Ver Meus Projetos</a>
+        </div>
+        <div class="hero-image">
+            <img src="images/profile.jpg" alt="Foto de Flávio Medeiros" onerror="this.src='https://via.placeholder.com/300x300?text=Flavio'">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Sobre Mim</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Sou um desenvolvedor full stack com experiência em tecnologias web modernas. Apaixonado por resolver problemas complexos e criar interfaces intuitivas.</p>
+                    <p>Minhas habilidades incluem HTML, CSS, JavaScript, React, Node.js, Python e muito mais.</p>
+                </div>
+                <div class="skills">
+                    <h3>Habilidades</h3>
+                    <div class="skill-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Python</span>
+                        <span>Git</span>
+                        <span>SQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Meus Projetos</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x250?text=Projeto+1" alt="Projeto 1">
+                    <h3>Projeto 1</h3>
+                    <p>Descrição breve do projeto 1. Tecnologias usadas: React, Node.js.</p>
+                    <a href="#" class="btn">Ver Projeto</a>
+                </div>
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x250?text=Projeto+2" alt="Projeto 2">
+                    <h3>Projeto 2</h3>
+                    <p>Descrição breve do projeto 2. Tecnologias usadas: Python, Django.</p>
+                    <a href="#" class="btn">Ver Projeto</a>
+                </div>
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x250?text=Projeto+3" alt="Projeto 3">
+                    <h3>Projeto 3</h3>
+                    <p>Descrição breve do projeto 3. Tecnologias usadas: HTML, CSS, JS.</p>
+                    <a href="#" class="btn">Ver Projeto</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Seu Nome" required>
+                <input type="email" placeholder="Seu Email" required>
+                <textarea placeholder="Sua Mensagem" required></textarea>
+                <button type="submit" class="btn">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Flávio Medeiros. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
